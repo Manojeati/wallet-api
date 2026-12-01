@@ -59,4 +59,4 @@ if (require.main === module) {
   createServer().listen(port, () => console.log(`Wallet API listening on http://localhost:${port}`));
 }
 
-module.exports = { createServer };
+module.exports = { createServer, handler };
